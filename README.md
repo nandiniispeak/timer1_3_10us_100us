@@ -21,4 +21,4 @@ This repository contains an STM32 micro-controller project designed to generate 
 1. Open **PICSimLab**.
 2. Select the **STM32F103C8T6 (Blue pill)** board from the board menu.
 3. Go to `File` -> `Load Bin`.
-4. Browse to the project's build directory (e,g., /Debug), select the .bin file, and click **Open**.
+4. Browse to the project's build directory (e.g., /Debug), select the `.bin` file, and click **Open**.
